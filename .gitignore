@@ -1,0 +1,11 @@
+# Evitar subir datasets crudos pesados
+data/raw/*.csv
+data/raw/*.xlsx
+
+# Entornos y caché de Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
